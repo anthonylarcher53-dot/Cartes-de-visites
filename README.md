@@ -1,2 +1,2 @@
 # Cartes-de-visite
-Cartes de visites numériques virtuelles
+Cartes de visite numériques virtuelles
